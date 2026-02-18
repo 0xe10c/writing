@@ -1,5 +1,5 @@
-# Coming Soon!
 
-Future home of writing pertaining to adventures in offsensive security.
+# Adventures in Offensive Security
 
-Stay tuned!
+This is where I'm publishing notes, writeups, and anything I might find interesting in my offensive security journey.
+
